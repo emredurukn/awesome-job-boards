@@ -181,7 +181,6 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Solana Jobs](https://jobs.solana.com/jobs)
 - [Dragonfly Jobs](https://jobs.dragonfly.xyz/jobs)
 - [Remote3](https://www.remote3.co/remote-web3-jobs)
-- [Jobstash](https://jobstash.xyz/)
 - [BeInCrypto Jobs](https://beincrypto.com/jobs/)
 - [Sail on Chain](https://sailonchain.com/)
 - [web3vacancy](https://web3vacancy.com/) - Crypto-native job board aggregating 2,400+ roles from DeFi, L2s, wallets, and infrastructure companies. Updated every 5 minutes.
@@ -217,7 +216,6 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 
 - [CyberSecurityJobsite](https://www.cybersecurityjobsite.com/jobs/)
 - [CyberSecurityJobs](https://www.cybersecurityjobs.com/)
-- [InfoSec Jobs](https://infosec-jobs.net) - Security roles across 17 countries, aggregated daily from 40+ sources.
 - [ClearedJobs.Net](https://clearedjobs.net) - US defense and intelligence roles requiring a security clearance.
 - [IdentitySecurityJobs](https://identitysecurityjobs.com/) - Identity and access management, privileged access management, and identity governance jobs in the United States.
 - [IndustrialCyberJobs](https://industrialcyberjobs.com/) - OT and industrial control system security jobs across energy, utilities, and manufacturing.
