@@ -535,6 +535,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [RoleGig](https://rolegig.com/) - Free weekly job lists for technical writing, product, QA, AI and ML, and developer roles, laid out by region, including remote roles that hire across countries.
 - [FindYourCareer](https://findyourcareer.io) - Jobs in all fields read from employers' own hiring pages, showing how long each ad has been online. Paid pass ($9/month) for the full list.
 - [openradar](https://openradar.fun) - Open feed of vacancies and freelance orders from boards, RSS, Telegram channels and ATS career pages; contacts stay in the post, free API, RSS and MCP, no paid tier.
+- [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 
 ## Entry Level
 
