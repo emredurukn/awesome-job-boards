@@ -111,6 +111,8 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [ResumeSkip](https://resumeskip.com/ats-parser-test/) - Free ATS parser test that simulates how Workday, Greenhouse, Lever, iCIMS and 8 other systems read a resume, in the browser with no sign-up. Also tailors a resume to a job posting using only your real experience. Free plan.
 - [Prepin](https://prepin.ai/ai-mock-interview/) - Free voice mock interviews with an AI interviewer and 3,000+ interview questions with sample answers.
 - [Worklittle](https://worklittle.com) - Free job search over 7.5M+ jobs read from company career pages. It can also apply for you on the employer's own form.
+- [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
+- [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 
 ## AI
 
@@ -371,6 +373,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [CreatorJobBoard](https://creatorjobboard.com) - Job board for the creator economy, featuring video editing, design, social media, UGC, and growth roles.
 - [SideQuest Board](https://www.sidequestboard.app) - Freelance gigs aggregated from public communities into one clean feed, for developers, designers, writers, and other freelancers.
 - [Only Hiring](https://onlyhiring.hassandev.me/) - Job posts from r/forhire and other hiring subreddits, with self-promotion and spam filtered out and a scam score on each job.
+- [cutters.club](https://cutters.club) - Freelance job board for video and audio editing, UGC, scriptwriting, social media, paid media and AI automation.
 
 ## Fashion
 
