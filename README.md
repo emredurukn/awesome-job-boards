@@ -413,6 +413,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Wilderness Staff Jobs](https://wildernessstaffjobs.com) - Outdoor guide, park ranger, camp counselor, and adventure tourism positions.
 - [WildWork](https://wildwork.io) - Ranch hand, fishing and hunting guide, wildland firefighter, deckhand, and seasonal outdoor jobs across the US, with housing and season dates up front.
 - [GymHires](https://gymhires.com/) - Gym management, personal training, and group fitness jobs in the United States.
+- [Bike Job Board](https://bikejobboard.com) - Bicycle industry jobs worldwide, including mechanic, retail, design, and delivery roles, searchable by list or map.
 
 ## Creative & Gig Work
 
