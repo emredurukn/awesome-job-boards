@@ -111,6 +111,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [ResumeSkip](https://resumeskip.com/ats-parser-test/) - Free ATS parser test that simulates how Workday, Greenhouse, Lever, iCIMS and 8 other systems read a resume, in the browser with no sign-up. Also tailors a resume to a job posting using only your real experience. Free plan.
 - [Prepin](https://prepin.ai/ai-mock-interview/) - Free voice mock interviews with an AI interviewer and 3,000+ interview questions with sample answers.
 - [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
+- [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 
 ## AI
 
@@ -182,7 +183,6 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Solana Jobs](https://jobs.solana.com/jobs)
 - [Dragonfly Jobs](https://jobs.dragonfly.xyz/jobs)
 - [Remote3](https://www.remote3.co/remote-web3-jobs)
-- [Jobstash](https://jobstash.xyz/)
 - [BeInCrypto Jobs](https://beincrypto.com/jobs/)
 - [Sail on Chain](https://sailonchain.com/)
 - [web3vacancy](https://web3vacancy.com/) - Crypto-native job board aggregating 2,400+ roles from DeFi, L2s, wallets, and infrastructure companies. Updated every 5 minutes.
@@ -218,7 +218,6 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 
 - [CyberSecurityJobsite](https://www.cybersecurityjobsite.com/jobs/)
 - [CyberSecurityJobs](https://www.cybersecurityjobs.com/)
-- [InfoSec Jobs](https://infosec-jobs.net) - Security roles across 17 countries, aggregated daily from 40+ sources.
 - [ClearedJobs.Net](https://clearedjobs.net) - US defense and intelligence roles requiring a security clearance.
 - [IdentitySecurityJobs](https://identitysecurityjobs.com/) - Identity and access management, privileged access management, and identity governance jobs in the United States.
 - [IndustrialCyberJobs](https://industrialcyberjobs.com/) - OT and industrial control system security jobs across energy, utilities, and manufacturing.
@@ -373,6 +372,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [CreatorJobBoard](https://creatorjobboard.com) - Job board for the creator economy, featuring video editing, design, social media, UGC, and growth roles.
 - [SideQuest Board](https://www.sidequestboard.app) - Freelance gigs aggregated from public communities into one clean feed, for developers, designers, writers, and other freelancers.
 - [Only Hiring](https://onlyhiring.hassandev.me/) - Job posts from r/forhire and other hiring subreddits, with self-promotion and spam filtered out and a scam score on each job.
+- [cutters.club](https://cutters.club) - Freelance job board for video and audio editing, UGC, scriptwriting, social media, paid media and AI automation.
 
 ## Fashion
 
@@ -538,6 +538,8 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [RoleGig](https://rolegig.com/) - Free weekly job lists for technical writing, product, QA, AI and ML, and developer roles, laid out by region, including remote roles that hire across countries.
 - [FindYourCareer](https://findyourcareer.io) - Jobs in all fields read from employers' own hiring pages, showing how long each ad has been online. Paid pass ($9/month) for the full list.
 - [openradar](https://openradar.fun) - Open feed of vacancies and freelance orders from boards, RSS, Telegram channels and ATS career pages; contacts stay in the post, free API, RSS and MCP, no paid tier.
+- [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
+- [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
 
 ## Entry Level
 
