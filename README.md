@@ -110,6 +110,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Career Copilot](https://www.getcareerscore.com/ats-resume-checker) - Free ATS resume checker, no account; shows which ATS a job uses.
 - [ResumeSkip](https://resumeskip.com/ats-parser-test/) - Free ATS parser test that simulates how Workday, Greenhouse, Lever, iCIMS and 8 other systems read a resume, in the browser with no sign-up. Also tailors a resume to a job posting using only your real experience. Free plan.
 - [Prepin](https://prepin.ai/ai-mock-interview/) - Free voice mock interviews with an AI interviewer and 3,000+ interview questions with sample answers.
+- [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
 - [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 
 ## AI
