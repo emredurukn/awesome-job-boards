@@ -273,6 +273,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
+- [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
 - [Career Vault](https://careervault.io/)
 - [Jobspresso](https://jobspresso.co/remote-work/)
 - [We Work Remotely](https://weworkremotely.com/)
