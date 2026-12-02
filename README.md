@@ -634,6 +634,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Hanzilla Jobs](https://jobs.hanzilla.co/) - Daily-updated Canadian student and recent-grad jobs across internships, co-ops, new grad, junior, and entry-level roles.
 - [MapleStack](https://maplestack.ca/) - Canadian jobs with AI-powered matching.
 - [MapleRoles](https://www.mapleroles.ca/) - Canadian jobs from employers' own career pages, checked twice a day, with a resume match score.
+- [SEYLING](https://seyling.ca/) - Remote and hybrid jobs open to people in Canada, in English and French, with the provinces that can apply on each listing.
 
 ### UK
 
