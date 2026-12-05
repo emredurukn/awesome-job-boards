@@ -113,6 +113,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Worklittle](https://worklittle.com) - Free job search over 7.5M+ jobs read from company career pages. It can also apply for you on the employer's own form.
 - [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
 - [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+- [mozg-outreach](https://github.com/DoctorMozg/mozg-outreach) - Open-source local app that finds job openings and freelance gigs matching your CV, scores them, links every field to its source, and drafts cover letters and proposals in your voice. Never sends anything. GPL-3.0, runs on your own Claude Code login.
 
 ## AI
 
