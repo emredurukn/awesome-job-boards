@@ -153,6 +153,8 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Get Paid To Train AI](https://getpaidtotrain.ai) - Find paid AI training work in data labeling, evaluation, and similar roles.
 - [The Bot Faculty](https://www.thebotfaculty.com) - Remote AI training and evaluation jobs with the pay and accepted countries each posting states, and a check of which roles fit your country and credentials.
 - [AI Training Pay](https://www.aitrainingpay.com) - 4,000+ open AI training roles from 16 platforms (Mercor, Handshake AI, micro1, Alignerr and more) with the pay each listing states, platform profiles (payouts, lawsuits), a scam checker and a monthly pay report with CC BY data. Updated daily, free, no signup. Some links are referral links.
+- [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
+- [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 
 ## Data
 
@@ -170,6 +172,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Get Data Engineering Jobs](https://getdataengineeringjobs.com/) - Data engineering jobs from company career pages, job boards and Hacker News, filterable by tech stack, salary, remote policy and visa sponsorship.
 - [GeospatialCareers](https://geospatialcareers.com/) - GIS, remote sensing, and geospatial data jobs in the United States.
 - [Quant Challenges](https://quantchallenges.com/jobs) - 550+ quantitative research, trading, and developer roles parsed directly from 70+ prop trading firms and hedge funds' Greenhouse, Ashby, and Lever ATS boards, with employer-stated USD salary ranges and visa-sponsorship filters. Free, no signup.
+- [Vector87](https://vector87.com/) - 29,700+ AI, ML, Data Science, and Data Engineering jobs tracked directly from S&P 500 and EU TOP 100 corporate ATS portals across 30+ countries, with tech stack and salary benchmarks. Free, no signup.
 
 ## Blockchain
 
@@ -274,6 +277,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
+- [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
 - [Career Vault](https://careervault.io/)
 - [Jobspresso](https://jobspresso.co/remote-work/)
 - [We Work Remotely](https://weworkremotely.com/)
@@ -338,6 +342,8 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [We Are Distributed](https://wearedistributed.org/jobs)
 - [First Monday](https://firstmonday.ai) - Remote jobs from employers' own job pages, with, for each of 23 countries, whether the job can hire someone living there, quoting the post.
 - [Munusly](https://munusly.com) - Remote marketing job board. Every listing shows which countries a candidate can apply from.
+- [WorkForOnlyFans](https://workforonlyfans.com) - Free remote job board for OnlyFans creator agencies: chatters, account managers, video editors, marketers and virtual assistants. Every listing is reviewed before it goes live.
+- [WorkinVirtual](https://workinvirtual.com/us-nationwide-remote-jobs/) - Free-to-browse remote jobs listed as open across the U.S., with work-location labels and application routes on the individual listings, plus guidance on confirming state eligibility, hours, and travel before applying.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -414,6 +420,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Wilderness Staff Jobs](https://wildernessstaffjobs.com) - Outdoor guide, park ranger, camp counselor, and adventure tourism positions.
 - [WildWork](https://wildwork.io) - Ranch hand, fishing and hunting guide, wildland firefighter, deckhand, and seasonal outdoor jobs across the US, with housing and season dates up front.
 - [GymHires](https://gymhires.com/) - Gym management, personal training, and group fitness jobs in the United States.
+- [Bike Job Board](https://bikejobboard.com) - Bicycle industry jobs worldwide, including mechanic, retail, design, and delivery roles, searchable by list or map.
 
 ## Creative & Gig Work
 
@@ -613,6 +620,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [USDevJobs](https://usdevjobs.com/) - Real-time job aggregator for software, AI/ML, and data engineer roles at US startups.
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
 - [RemoteWorkUSA](https://www.remoteworkusa.com/) - Remote jobs for US residents, with location and category filters for easy search.
+- [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from 900+ US tech companies' own careers pages, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down daily. Free to search.
 
 ### Australia
 
@@ -635,6 +643,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Hanzilla Jobs](https://jobs.hanzilla.co/) - Daily-updated Canadian student and recent-grad jobs across internships, co-ops, new grad, junior, and entry-level roles.
 - [MapleStack](https://maplestack.ca/) - Canadian jobs with AI-powered matching.
 - [MapleRoles](https://www.mapleroles.ca/) - Canadian jobs from employers' own career pages, checked twice a day, with a resume match score.
+- [SEYLING](https://seyling.ca/) - Remote and hybrid jobs open to people in Canada, in English and French, with the provinces that can apply on each listing.
 
 ### UK
 
