@@ -337,6 +337,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [We Are Distributed](https://wearedistributed.org/jobs)
 - [First Monday](https://firstmonday.ai) - Remote jobs from employers' own job pages, with, for each of 23 countries, whether the job can hire someone living there, quoting the post.
 - [Munusly](https://munusly.com) - Remote marketing job board. Every listing shows which countries a candidate can apply from.
+- [vaguinhas](https://vaguinhas.com.br) - Remote and hybrid jobs in Brazil, in Portuguese, collected daily from companies' own career pages. Free, no sign-up on vaguinhas.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
