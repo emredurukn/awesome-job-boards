@@ -2,6 +2,8 @@
 
 Websites and tools for discovering career opportunities, freelance gigs, and hiring talent.
 
+If you find this list helpful, consider supporting it via [GitHub Sponsors](https://github.com/sponsors/emredurukn) or [Buy Me a Coffee](https://buymeacoffee.com/emredurukn).
+
 ## Contents
 
 - [General](#general)
