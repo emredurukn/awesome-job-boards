@@ -447,6 +447,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [HydroCareers](https://hydrocareers.com/) - Hydropower, pumped storage, and dam engineering jobs.
 - [NuclearHires](https://nuclearhires.com/) - Nuclear power, small modular reactor, and fusion energy jobs in the United States.
 - [SolarHires](https://solarhires.com/) - Solar installation, project development, and engineering jobs in the United States.
+- [Green Jobs HQ](https://greenjobshq.com/) - 10,800+ daily-verified climate, clean-energy, and environmental jobs across 88 countries, synced from company ATS feeds.
 
 ## Impact
 
