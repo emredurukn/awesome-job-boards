@@ -113,6 +113,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Worklittle](https://worklittle.com) - Free job search over 7.5M+ jobs read from company career pages. It can also apply for you on the employer's own form.
 - [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
 - [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+- [Firecrawl Job Postings](https://www.skills.sh/firecrawl/skills/firecrawl-job-postings) - Agent skill for Claude Code, Codex and other AI agents that searches the web for openings matching your role, location and pay, then scrapes each employer posting or applicant tracking page to confirm the role is still open. With the Firecrawl MCP server or CLI, the same agent can also query [Firecrawl Alexandria Jobs](https://alexandria.firecrawl.dev/categories/jobs) for postings from Greenhouse, Ashby and Workday career sites and Glassdoor. Needs a Firecrawl API key.
 
 ## AI
 
