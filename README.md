@@ -152,6 +152,7 @@ Websites and tools for discovering career opportunities, freelance gigs, and hir
 - [Robotic Jobs](https://roboticjobs.ai/) - Robotics vacancies across software, AI, hardware, autonomous vehicles, and automation, with links to employer application pages.
 - [Get Paid To Train AI](https://getpaidtotrain.ai) - Find paid AI training work in data labeling, evaluation, and similar roles.
 - [The Bot Faculty](https://www.thebotfaculty.com) - Remote AI training and evaluation jobs with the pay and accepted countries each posting states, and a check of which roles fit your country and credentials.
+- [AI Training Pay](https://www.aitrainingpay.com) - 4,000+ open AI training roles from 16 platforms (Mercor, Handshake AI, micro1, Alignerr and more) with the pay each listing states, platform profiles (payouts, lawsuits), a scam checker and a monthly pay report with CC BY data. Updated daily, free, no signup. Some links are referral links.
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 
