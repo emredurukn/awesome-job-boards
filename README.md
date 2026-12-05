@@ -115,6 +115,9 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Worklittle](https://worklittle.com) - Free job search over 7.5M+ jobs read from company career pages. It can also apply for you on the employer's own form.
 - [Pamposhun](https://pamposhun.com) - AI job agent for 50,000+ live jobs read daily from 400+ companies' own career pages, in India and abroad. It fills the company's own form (Greenhouse, Lever, Ashby, Workday, Oracle) using only facts you confirmed, and submits only with your approval. 5 free applications, then from ₹599 or $10 a month.
 - [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+- [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
+- [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
+- [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
 
 ## AI
 
@@ -588,6 +591,7 @@ You can also check out [awesome-internships](https://github.com/lodthe/awesome-i
 - [Workatastartup](https://www.workatastartup.com/jobs)
 - [f6s](https://www.f6s.com/jobs)
 - [Sara's List](https://thesaraslist.com/) - Jobs at private companies valued $250M to $20B, each valuation with its source.
+- [Aarivi](https://aarivi.com/startup-jobs) - Startup listings grouped by role and city, with salary and work mode where available.
 
 ## Open Source
 
@@ -811,6 +815,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [India Tech Jobs](https://github.com/landedjobs/india-tech-jobs) - Open software, AI, data, product, and design roles in India and India-eligible remote, refreshed every 2 days.
 - [Naukri](https://www.naukri.com/)
 - [IDE Jobs](https://idejobs.com) - Job search for software engineers in India: engineering roles only, searchable by role, city, experience, workplace and level, refreshed every morning.
+- [TechReferrals](https://techreferrals.in/) - Tech hiring and referral posts in India, filterable by role, company, and city, with links to the original posts.
 
 ### Asia
 
