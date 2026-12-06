@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [ATS Resume Checker](https://atsresumechecker.app/) - Free ATS resume checker: upload a PDF or DOCX to see the text an ATS reads, a plain-English fix list and a score against a job description. Download a fixed one-column copy without an account.
 
 ## AI
 
