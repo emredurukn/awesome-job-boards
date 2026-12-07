@@ -160,6 +160,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [AI Training Pay](https://www.aitrainingpay.com) - 4,000+ open AI training roles from 16 platforms (Mercor, Handshake AI, micro1, Alignerr and more) with the pay each listing states, platform profiles (payouts, lawsuits), a scam checker and a monthly pay report with CC BY data. Updated daily, free, no signup. Some links are referral links.
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
+- [AI Safety Careers](https://aisafetycareers.org/) - Free job board for AI safety and AI security roles, with filters for remote work, visa sponsorship, seniority, and salary.
 
 ## Data
 
