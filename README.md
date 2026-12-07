@@ -351,6 +351,8 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [WorkForOnlyFans](https://workforonlyfans.com) - Free remote job board for OnlyFans creator agencies: chatters, account managers, video editors, marketers and virtual assistants. Every listing is reviewed before it goes live.
 - [WorkinVirtual](https://workinvirtual.com/us-nationwide-remote-jobs/) - Free-to-browse remote jobs listed as open across the U.S., with work-location labels and application routes on the individual listings, plus guidance on confirming state eligibility, hours, and travel before applying.
 - [FreshJobList](https://freshjoblist.com) - Free remote, hybrid and on-site jobs from company career pages, refreshed daily; no account needed.
+- [WorkFromHomeJobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
+- [Remotified](https://remotified.co) - Remote jobs you can actually apply to. Every job says first whether you can apply from your country, and who says so.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -571,6 +573,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Internasia](https://internasia.com/) - English-speaking internships in Asia for students and recent graduates.
 - [AI PhD Internships 2027](https://github.com/cookllm/AI-PhD-Internships-2027) - AI and ML research internships that require or prefer a PhD, for Summer 2027 and off-cycle terms. Updated daily from company career pages, with direct apply links.
 - [FirstHire](https://getfirsthire.com/) - Fresher, new grad and internship jobs in India and the US, shown minutes after posting; the feed only has jobs from the last 48 hours.
+- [RoleWeek New Grad](https://roleweek.com/entry-level/new-grad/) - New grad and early-career developer jobs in the US and Canada, posted in the last 7 days plus older ones still open, read daily from employers' own careers pages. No account needed.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
