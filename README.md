@@ -289,7 +289,6 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [We Work Remotely](https://weworkremotely.com/)
 - [RemoteYeah](https://remoteyeah.com/)
 - [Remotive](https://remotive.com/)
-- [Remoote](https://remoote.app/remote-working) - Remote jobs with country, skill, and experience filters; optional paid subscriptions.
 - [Remote](https://remote.com/jobs/all)
 - [remote | OK](https://remoteok.com/)
 - [JustRemote](https://justremote.co/)
@@ -339,7 +338,6 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Remote Landers](https://remotelanders.com) - Fully remote jobs from employers' own ATS, salary shown on every listing.
 - [RemoteHunt](https://remotehunt.app/jobs) - Remote jobs that can hire in your country, from 2,400+ employer career pages, each scored 0-100 against your resume.
 - [NodJobs](https://nodjobs.com) - Hand-picked remote jobs sourced directly from company career pages, with exact salaries shown free and a direct apply link to the employer on every listing; no duplicates or stale posts.
-- [HeyRole](https://heyrole.ai/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
 - [ApplyRemote](https://applyremote.co/) - Remote job board with worldwide opportunities, an ATS-friendly CV builder, AI cover letters, and application tracking.
 - [RemoteOrNothing](https://remoteornothing.com/) - Source-checked fully remote roles with location eligibility and direct employer application links.
 - [VirtualVocations](https://www.virtualvocations.com/)
@@ -668,7 +666,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [IT Jobs Watch](https://www.itjobswatch.co.uk/)
 - [Gumtree](https://www.gumtree.com/jobs)
 - [Hunt UK Visa Sponsors](https://www.huntukvisasponsors.com/)
-- [Welcome to the jungle](https://uk.welcometothejungle.com/)
+- [Welcome to the jungle](https://www.welcometothejungle.com/jobs)
 - [DefiniteJobs](https://definitejobs.co.uk/find-jobs/)
 - [UK Visa Jobs](https://www.ukvisajobs.com/)
 - [SponsorJobs](https://sponsorjobs.co/)
