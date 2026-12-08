@@ -438,6 +438,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [ClimateTechList](https://www.climatetechlist.com/) - Climate tech / green energy jobs for software engineers.
 - [Climatebase](https://climatebase.org/) - Access to job openings at thousands of climate tech companies and nonprofits.
+- [Flyway](https://theflyway.work/) - Remote, part-time & contract jobs and consultancies in climate, ESG, sustainability & social impact, with visa-friendly and career-change categories. Totally free.
 - [Green Jobs HQ](https://greenjobshq.com/) - 11,000+ climate, renewable-energy, and sustainability jobs worldwide collected daily from 640+ employer career sites, filterable by sector, job function, country, remote status, and salary (plus a free MCP server at `https://mcp.greenjobshq.com`).
 - [GreenLever](https://greenlever.co/)
 - [Rejobs](https://rejobs.org/en/) - Renewable Energy Jobs.
