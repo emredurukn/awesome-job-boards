@@ -117,6 +117,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
+- [PrismResume](https://prismresume.com/check) - Free ATS resume checker, plain-text parser preview, and 19 MIT-licensed single-column `.docx` templates with zero sign-up wall.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
 
 ## AI
