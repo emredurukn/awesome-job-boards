@@ -560,6 +560,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [openradar](https://openradar.fun) - Open feed of vacancies and freelance orders from boards, RSS, Telegram channels and ATS career pages; contacts stay in the post, free API, RSS and MCP, no paid tier.
 - [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 - [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
+- [Compliance Jobs](https://www.compliancejobs.io/) - Compliance roles in fintech, crypto, payments, AI and regtech. Financial crime, product, AML, engineering, risk, legal, audit and more. Salary data, interview prep, libraries, weekly newsletter, talent pool, job alerts.
 
 ## Entry Level
 
