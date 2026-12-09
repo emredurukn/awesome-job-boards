@@ -281,6 +281,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 ## Remote
 
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
+- [Desde Acá](https://desdeaca.com/) - Free remote and hybrid jobs for 18 Latin American countries, collected directly from companies' career pages (no agencies). Also in Portuguese for Brazil.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
 - [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
