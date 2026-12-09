@@ -645,6 +645,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Student Job Board](https://www.studentjobboard.com.au/)
 - [Resource Jobs](https://www.resourcejobs.au/)
 - [SpotJobs](https://spotjobs.com/) - Fly-in fly-out and remote site jobs in Australia, including mining, trades, and camp services.
+- [Jobs In Perth](https://jobsinperth.com.au/) - Perth and Western Australia job board, including WA Government, FIFO, and regional roles. Free for job seekers.
 
 ### Canada
 
