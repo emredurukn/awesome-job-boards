@@ -826,6 +826,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Naukri](https://www.naukri.com/)
 - [IDE Jobs](https://idejobs.com) - Job search for software engineers in India: engineering roles only, searchable by role, city, experience, workplace and level, refreshed every morning.
 - [TechReferrals](https://techreferrals.in/) - Tech hiring and referral posts in India, filterable by role, company, and city, with links to the original posts.
+- [Skynett Jobs](https://jobs.skynettstudio.com) - Software, AI and data jobs from 196 product companies' own career pages (Greenhouse, Lever, Ashby, Workday), filterable by role, city and experience, refreshed every 6 hours. Free, no sign-up.
 
 ### Asia
 
