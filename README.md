@@ -277,6 +277,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Foorilla](https://foorilla.com/hiring/) - Tech and coding job listings.
 - [testdevjobs](https://testdevjobs.com/)
 - [Techny](https://techny.dev/) - Tech jobs in Egypt, Saudi Arabia and the UAE, read from company career pages every 3 hours.
+- [DevBlast](https://devblast.co/) - Daily email of curated developer jobs: backend, frontend, full stack, mobile, DevOps, data and game programming, from entry level to lead. Company names and apply links are for members.
 
 ## Remote
 
