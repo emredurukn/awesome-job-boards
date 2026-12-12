@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [VisaPath](https://visaspaths.com/visa-jobs/) - Free zero-login search across 8.77M+ direct-ATS job openings cross-matched against 10-country official government visa sponsor registers (UK, US, NL, CA, DE, AU, NZ, IE, SG, CH), plus a free ATS resume & visa keyword checker.
 
 ## AI
 
