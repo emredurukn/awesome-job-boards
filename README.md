@@ -681,6 +681,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [QSCareers](https://qscareers.co.uk/) - Quantity surveying, cost consultancy, and construction commercial management jobs in the UK.
 - [Outside IR35 Tech Jobs](https://outsideir35.org.uk/) - Tech-based contract roles outside of IR35 legislation.
 - [Totaljobs](https://www.totaljobs.com/)
+- [JobMatcher UK](https://jobmatcherlab.com/) - UK jobs from retail, logistics and hospitality employers on a map, filterable by town, with a take-home pay calculator.
 
 ### Germany
 
@@ -771,6 +772,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Zalando Jobs](https://jobs.zalando.com/en/jobs/)
 - [Euro Engineer Jobs](https://www.euroengineerjobs.com/)
 - [No Fluff Jobs](https://nofluffjobs.com/) - Poland & Hungary.
+- [JobMatcher](https://jobmatcher.hu/) - Hungary. Jobs on a map, filterable by town and category, with a gross-to-net salary calculator.
 - [Duunitori](https://duunitori.fi/tyopaikat) - Finland.
 - [jobbsafari.no](https://jobbsafari.no/ledige-stillinger) - Norway.
 - [NIJOBS](https://www.nijobs.com/) - Ireland.
