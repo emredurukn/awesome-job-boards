@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Game Based Assessment](https://gamebasedassessment.com/) - Browser practice for the games employers send candidates (HireVue, pymetrics, Arctic Shores, Aon, Harver, Plum). Each game is free to play once with no sign-up; 30-day passes are paid. Independent, not affiliated with those providers.
 
 ## AI
 
