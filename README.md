@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Hireex](https://hireex.ai/) - Collect job postings from different sources and keep application statuses and notes together on your computer. Free for job seekers.
 
 ## AI
 
