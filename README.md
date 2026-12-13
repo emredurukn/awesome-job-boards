@@ -281,6 +281,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 
 ## Remote
 
+- [Avelstair Works](https://avelstairworks.com/?lang=en) - Search remote contracts by skill and applicant country.
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
