@@ -286,11 +286,11 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
 - [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
 - [Career Vault](https://careervault.io/)
+- [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [Jobspresso](https://jobspresso.co/remote-work/)
 - [We Work Remotely](https://weworkremotely.com/)
 - [RemoteYeah](https://remoteyeah.com/)
 - [Remotive](https://remotive.com/)
-- [Remoote](https://remoote.app/remote-working) - Remote jobs with country, skill, and experience filters; optional paid subscriptions.
 - [Remote](https://remote.com/jobs/all)
 - [remote | OK](https://remoteok.com/)
 - [JustRemote](https://justremote.co/)
@@ -340,7 +340,6 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Remote Landers](https://remotelanders.com) - Fully remote jobs from employers' own ATS, salary shown on every listing.
 - [RemoteHunt](https://remotehunt.app/jobs) - Remote jobs that can hire in your country, from 2,400+ employer career pages, each scored 0-100 against your resume.
 - [NodJobs](https://nodjobs.com) - Hand-picked remote jobs sourced directly from company career pages, with exact salaries shown free and a direct apply link to the employer on every listing; no duplicates or stale posts.
-- [HeyRole](https://heyrole.ai/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
 - [ApplyRemote](https://applyremote.co/) - Remote job board with worldwide opportunities, an ATS-friendly CV builder, AI cover letters, and application tracking.
 - [RemoteOrNothing](https://remoteornothing.com/) - Source-checked fully remote roles with location eligibility and direct employer application links.
 - [VirtualVocations](https://www.virtualvocations.com/)
@@ -354,6 +353,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [FreshJobList](https://freshjoblist.com) - Free remote, hybrid and on-site jobs from company career pages, refreshed daily; no account needed.
 - [WorkFromHomeJobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
 - [Remotified](https://remotified.co) - Remote jobs you can actually apply to. Every job says first whether you can apply from your country, and who says so.
+- [TrulyRemoteWork](https://trulyremotework.com) - Remote jobs open to applicants in any country, each checked for country, timezone and relocation limits before listing.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -441,6 +441,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [ClimateTechList](https://www.climatetechlist.com/) - Climate tech / green energy jobs for software engineers.
 - [Climatebase](https://climatebase.org/) - Access to job openings at thousands of climate tech companies and nonprofits.
+- [Flyway](https://theflyway.work/) - Remote, part-time & contract jobs and consultancies in climate, ESG, sustainability & social impact, with visa-friendly and career-change categories. Totally free.
 - [Green Jobs HQ](https://greenjobshq.com/) - 11,000+ climate, renewable-energy, and sustainability jobs worldwide collected daily from 640+ employer career sites, filterable by sector, job function, country, remote status, and salary (plus a free MCP server at `https://mcp.greenjobshq.com`).
 - [GreenLever](https://greenlever.co/)
 - [Rejobs](https://rejobs.org/en/) - Renewable Energy Jobs.
@@ -576,6 +577,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [AI PhD Internships 2027](https://github.com/cookllm/AI-PhD-Internships-2027) - AI and ML research internships that require or prefer a PhD, for Summer 2027 and off-cycle terms. Updated daily from company career pages, with direct apply links.
 - [FirstHire](https://getfirsthire.com/) - Fresher, new grad and internship jobs in India and the US, shown minutes after posting; the feed only has jobs from the last 48 hours.
 - [RoleWeek New Grad](https://roleweek.com/entry-level/new-grad/) - New grad and early-career developer jobs in the US and Canada, posted in the last 7 days plus older ones still open, read daily from employers' own careers pages. No account needed.
+- [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, linked to employers' own postings, with each company's hiring steps and re-apply rule where published. No account needed.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
@@ -635,6 +637,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [RemoteWorkUSA](https://www.remoteworkusa.com/) - Remote jobs for US residents, with location and category filters for easy search.
 - [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from 900+ US tech companies' own careers pages, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down daily. Free to search.
 - [hire.page](https://hire.page/) - Jobs at US companies that sponsor H-1B visas, read from each employer's own careers site every 15 minutes, with the company's Department of Labor and USCIS filing record. Free to search.
+- [CDLJobs.Now](https://cdljobs.now/) - Truck driving jobs across the US (Class A and B CDL: OTR, regional, local home-daily, owner-operator, tanker, hazmat), read every hour from carriers' own career sites, with pay where the carrier posts it. Free CDL practice tests for every state.
 
 ### Australia
 
@@ -644,6 +647,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Student Job Board](https://www.studentjobboard.com.au/)
 - [Resource Jobs](https://www.resourcejobs.au/)
 - [SpotJobs](https://spotjobs.com/) - Fly-in fly-out and remote site jobs in Australia, including mining, trades, and camp services.
+- [Jobs In Perth](https://jobsinperth.com.au/) - Perth and Western Australia job board, including WA Government, FIFO, and regional roles. Free for job seekers.
 
 ### Canada
 
@@ -669,7 +673,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [IT Jobs Watch](https://www.itjobswatch.co.uk/)
 - [Gumtree](https://www.gumtree.com/jobs)
 - [Hunt UK Visa Sponsors](https://www.huntukvisasponsors.com/)
-- [Welcome to the jungle](https://uk.welcometothejungle.com/)
+- [Welcome to the jungle](https://www.welcometothejungle.com/jobs)
 - [DefiniteJobs](https://definitejobs.co.uk/find-jobs/)
 - [UK Visa Jobs](https://www.ukvisajobs.com/)
 - [SponsorJobs](https://sponsorjobs.co/)
