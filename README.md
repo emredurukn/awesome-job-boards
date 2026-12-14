@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Ralue](https://ralue.app) - Centralized career profile that syncs LinkedIn, GitHub, Credly, WordPress, and Jira to keep resumes updated without manual re-entry. Supports job-specific resume branching, AI job-match and document editing, cover letters, ATS optimization, and watermark-free PDF/Word export via a real document engine (free tier available).
 
 ## AI
 
