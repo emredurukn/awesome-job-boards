@@ -355,6 +355,9 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [WorkFromHomeJobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
 - [Remotified](https://remotified.co) - Remote jobs you can actually apply to. Every job says first whether you can apply from your country, and who says so.
 - [TrulyRemoteWork](https://trulyremotework.com) - Remote jobs open to applicants in any country, each checked for country, timezone and relocation limits before listing.
+- [Remote Banking Jobs](https://remotebankingjobs.com/) - Remote banking, compliance, AML/KYC, risk, lending and fintech jobs, updated daily.
+- [Remote Real Estate Jobs](https://remoterealestatejobs.com/) - Remote real estate jobs: agents, transaction coordinators, property management, title and escrow, appraisal.
+- [Remote Tax Jobs](https://remotetaxjobs.com/) - Remote tax jobs: tax preparers, enrolled agents, tax accountants, corporate and international tax.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -414,6 +417,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Culinary Industry Jobs](https://culinaryindustryjobs.com) - Kitchen and restaurant jobs for line cooks, sous chefs, pastry chefs, FOH, and catering.
 - [JobCroissant](https://jobcroissant.com/) - Jobs for bakers, pastry chefs, cake decorators, and bakery professionals in the United States. Free for job seekers.
 - [PrivateClubCareers](https://privateclubcareers.com/) - Private club management, golf operations, and club dining jobs in the United States.
+- [Remote Hotel Jobs](https://remotehoteljobs.com/) - Remote-only hotel jobs: revenue management, distribution, reservations, hotel sales and travel advisors.
 
 ## Music & Entertainment
 
