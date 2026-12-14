@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [mozg-outreach](https://github.com/DoctorMozg/mozg-outreach) - Open-source local app that finds job openings and freelance gigs matching your CV, scores them, links every field to its source, and drafts cover letters and proposals in your voice. Never sends anything. GPL-3.0, runs on your own Claude Code login.
 
 ## AI
 
