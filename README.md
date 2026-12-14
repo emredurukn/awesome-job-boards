@@ -372,6 +372,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 ## Sales
 
 - [OTE Jobs](https://otejobs.com/) - Tech sales jobs (AE, SDR/BDR, Sales Engineer, VP Sales) with posted base and OTE pay, filterable by remote, hybrid and location.
+- [SalesJob](https://salesjob.one) - 700+ B2B SaaS Sales, Account Executive, SDR/BDR, Solutions Engineering & Customer Success roles pulled daily directly from 50+ tech employers' ATS boards, with salary/OTE visibility and free JSON API.
 
 ## Freelancer
 
