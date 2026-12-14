@@ -563,6 +563,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [openradar](https://openradar.fun) - Open feed of vacancies and freelance orders from boards, RSS, Telegram channels and ATS career pages; contacts stay in the post, free API, RSS and MCP, no paid tier.
 - [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 - [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
+- [7xjobs](https://7xjobs.com/) - Jobs in India, the US, UK, Canada, Germany, Australia, Singapore, the UAE and remote, read daily from 6,700+ companies' own hiring pages plus six remote boards. No reposts, free, no sign-up.
 
 ## Entry Level
 
