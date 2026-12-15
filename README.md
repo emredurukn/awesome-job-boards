@@ -392,6 +392,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [SideQuest Board](https://www.sidequestboard.app) - Freelance gigs aggregated from public communities into one clean feed, for developers, designers, writers, and other freelancers.
 - [Only Hiring](https://onlyhiring.hassandev.me/) - Job posts from r/forhire and other hiring subreddits, with self-promotion and spam filtered out and a scam score on each job.
 - [cutters.club](https://cutters.club) - Freelance job board for video and audio editing, UGC, scriptwriting, social media, paid media and AI automation.
+- [KreatorFlow Jobs](https://kreatorflow.ai/jobs) - Job board for AI video editors and AI UGC creators; editors apply free and keep 100% of their pay.
 
 ## Fashion
 
