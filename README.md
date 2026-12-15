@@ -355,6 +355,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
 - [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
+- [Actually Remote](https://actuallyremote.work/) - Remote jobs open to applicants in any country, with the eligibility each employer published, not inferred from the word "remote". Free, no account needed to browse.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
