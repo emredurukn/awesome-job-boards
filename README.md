@@ -165,6 +165,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 ## Data
 
 - [DataJobs.com](https://datajobs.com/)
+- [Data Job House](https://datajobhouse.com/) - Data jobs straight from employers' own careers pages, no recruiters
 - [icrunchdata](https://icrunchdata.com/)
 - [Opendatascience Jobs](https://jobs.opendatascience.com/)
 - [AnalyticsVidhya Jobs](https://jobsnew.analyticsvidhya.com/jobs/all)
