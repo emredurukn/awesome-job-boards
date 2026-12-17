@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [ATS Jobs Scraper (Apify)](https://apify.com/cobaltfern/ats-job-feed) - Pulls Greenhouse, Lever, Ashby and SmartRecruiters job postings from company career sites into one normalized feed, with keyword, location, remote and date filters and a new-jobs-only mode. Pay per job returned.
 
 ## AI
 
