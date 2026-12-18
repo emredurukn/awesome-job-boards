@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [1ClickJob](https://1clickjob.io) - 1,200,000+ jobs from 53 sources, each scored against your CV, and a CV written for the job you pick from your existing experience, with a cover note and answers for the employer's form. You apply yourself. 12 tailored CVs free.
 
 ## AI
 
