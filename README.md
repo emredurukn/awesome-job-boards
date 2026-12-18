@@ -161,6 +161,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
+- [JobPup](https://jobpup.com) - About 1,000 remote hourly roles from micro1, Mercor and other platforms, sorted into 60+ professions (doctors, lawyers, nurses, engineers) with the pay each posts, plus pay by profession. Updated daily, free, no signup. Some links are referral links.
 
 ## Data
 
