@@ -508,6 +508,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [PRSA Job Center](https://jobs.prsa.org/)
 - [eFinancialCareers](https://www.efinancialcareers.com/)
 - [Health eCareers](https://healthecareers.com/)
+- [NursingJobs.Now](https://nursingjobs.now/) - Dedicated US nursing job board for RNs, LPNs/LVNs, NPs, CRNAs, and CNAs with 114,000+ live openings synced daily from 2,000+ hospital, health system, and travel agency career sites, with posted pay, NLC compact license transfer pay guides, and FY2026 GSA travel stipends. Free for nurses.
 - [TechFetch](https://www.techfetch.com/)
 - [DiversityJobs](https://www.diversityjobs.com/)
 - [ClearanceJobs](https://www.clearancejobs.com/)
