@@ -617,6 +617,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Kube Careers](https://kube.careers)
 - [DevOps Jobs](https://devopsjobs.com) - DevOps, SRE, cloud and infrastructure roles, mostly US-based.
 - [Jobs Brief](https://jobsbrief.eu) - Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs - remote in EU.
+- [CloudJob](https://cloudjob.one) - 350+ Cloud, DevOps, SRE, Kubernetes & Platform Engineering jobs pulled daily from 42+ infrastructure companies' official ATS boards (Cloudflare, Databricks, Datadog, ClickHouse, Vercel, GitLab), free without login.
 
 ## Quantum Computing
 
