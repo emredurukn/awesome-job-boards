@@ -357,6 +357,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
+- [referry](https://referry.io) - Free remote & AI specialist job aggregator with transparent USD hourly pay across 32 languages, no login required.
 
 ## Product
 
