@@ -229,6 +229,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 
 - [CyberSecurityJobsite](https://www.cybersecurityjobsite.com/jobs/)
 - [CyberSecurityJobs](https://www.cybersecurityjobs.com/)
+- [CyberJobs.cc](https://cyberjobs.cc/) - Live US, UK, Canadian, and European cybersecurity jobs read directly from employer ATS boards with employer-stated salaries, clearance filters, and a keyless REST API / MCP server.
 - [ClearedJobs.Net](https://clearedjobs.net) - US defense and intelligence roles requiring a security clearance.
 - [IdentitySecurityJobs](https://identitysecurityjobs.com/) - Identity and access management, privileged access management, and identity governance jobs in the United States.
 - [IndustrialCyberJobs](https://industrialcyberjobs.com/) - OT and industrial control system security jobs across energy, utilities, and manufacturing.
