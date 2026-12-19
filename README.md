@@ -235,6 +235,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [infosecjobs.io](https://infosecjobs.io) - Cybersecurity and AI security jobs from employers' own job boards, with posted pay shown and the certifications and skills employers ask for.
 - [TrackACert Job Market](https://trackacert.io/job-market/us) - Search US and UK cybersecurity and IT vacancies by certifications mentioned in the advert, such as Security+, CISSP, and GCIH.
 - [Offers Security](https://security.offers.jp/) - Japanese cybersecurity jobs (full-time) collected daily from about 350 employers' own career pages, free to browse without sign-up.
+- [SecurityJob](https://securityjob.one) - Cybersecurity, AppSec, CloudSec, SecOps & Threat Research roles indexed daily directly from 45+ security employers' ATS boards (Cloudflare, CrowdStrike, Datadog, Anthropic, Snyk). Direct apply links, no login.
 
 ## Programming
 
