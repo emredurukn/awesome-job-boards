@@ -641,6 +641,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from 900+ US tech companies' own careers pages, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down daily. Free to search.
 - [hire.page](https://hire.page/) - Jobs at US companies that sponsor H-1B visas, read from each employer's own careers site every 15 minutes, with the company's Department of Labor and USCIS filing record. Free to search.
 - [CDLJobs.Now](https://cdljobs.now/) - Truck driving jobs across the US (Class A and B CDL: OTR, regional, local home-daily, owner-operator, tanker, hazmat), read every hour from carriers' own career sites, with pay where the carrier posts it. Free CDL practice tests for every state.
+- [Zodku](https://zodku.com/) - Local jobs at small and mid-sized US employers (healthcare, restaurants, warehouse, trades, office), read about twice a day from their own careers pages, with pay where the employer lists it. Taken-down jobs come down within hours. Free to search and apply.
 
 ### Australia
 
