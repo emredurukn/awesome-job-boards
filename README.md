@@ -437,6 +437,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [Creative Gig Jobs](https://creativegigjobs.com) - Freelance and gig jobs for designers, illustrators, photographers, and creative professionals.
 - [ClockInToday](https://clockintoday.com/) - Free directory of 112 US gig apps and jobs you can start without an interview, showing the minimum age, background check, vehicle needs, and payout speed for each.
+- [The UGC Jobs](https://theugcjobs.com/) - Free board of paid, remote UGC creator jobs from apps and brands, each checked by hand, with the pay on every listing and filters for country, face or no-face and pay type.
 
 ## Climate & Green Tech
 
