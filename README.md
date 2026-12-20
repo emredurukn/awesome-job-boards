@@ -230,6 +230,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [CyberSecurityJobsite](https://www.cybersecurityjobsite.com/jobs/)
 - [CyberSecurityJobs](https://www.cybersecurityjobs.com/)
 - [ClearedJobs.Net](https://clearedjobs.net) - US defense and intelligence roles requiring a security clearance.
+- [Blue Team Jobs](https://blueteamjobs.com) - Job board for defensive cybersecurity roles only: SOC analyst, incident response, detection engineering, DFIR and threat hunting.
 - [IdentitySecurityJobs](https://identitysecurityjobs.com/) - Identity and access management, privileged access management, and identity governance jobs in the United States.
 - [IndustrialCyberJobs](https://industrialcyberjobs.com/) - OT and industrial control system security jobs across energy, utilities, and manufacturing.
 - [infosecjobs.io](https://infosecjobs.io) - Cybersecurity and AI security jobs from employers' own job boards, with posted pay shown and the certifications and skills employers ask for.
