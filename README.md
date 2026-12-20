@@ -414,6 +414,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Culinary Industry Jobs](https://culinaryindustryjobs.com) - Kitchen and restaurant jobs for line cooks, sous chefs, pastry chefs, FOH, and catering.
 - [JobCroissant](https://jobcroissant.com/) - Jobs for bakers, pastry chefs, cake decorators, and bakery professionals in the United States. Free for job seekers.
 - [PrivateClubCareers](https://privateclubcareers.com/) - Private club management, golf operations, and club dining jobs in the United States.
+- [Hotel Jobs Worldwide](https://modjoy.xyz/) - Hotel and hospitality jobs across the USA, UAE, Gulf, Canada, UK, and Australia, with free applications via official sources.
 
 ## Music & Entertainment
 
