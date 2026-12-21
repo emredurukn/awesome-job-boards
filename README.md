@@ -284,6 +284,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
+- [beBee](https://bebee.com/us/jobs/remote) - Free global job board covering 99 countries and 41 languages, plus salary guides and a zero-auth remote MCP server / OpenAPI 3.1 for job search and benchmarks.
 - [Career Vault](https://careervault.io/)
 - [Jobspresso](https://jobspresso.co/remote-work/)
 - [We Work Remotely](https://weworkremotely.com/)
