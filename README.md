@@ -179,6 +179,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [GeospatialCareers](https://geospatialcareers.com/) - GIS, remote sensing, and geospatial data jobs in the United States.
 - [Quant Challenges](https://quantchallenges.com/jobs) - 550+ quantitative research, trading, and developer roles parsed directly from 70+ prop trading firms and hedge funds' Greenhouse, Ashby, and Lever ATS boards, with employer-stated USD salary ranges and visa-sponsorship filters. Free, no signup.
 - [Vector87](https://vector87.com/) - 29,700+ AI, ML, Data Science, and Data Engineering jobs tracked directly from S&P 500 and EU TOP 100 corporate ATS portals across 30+ countries, with tech stack and salary benchmarks. Free, no signup.
+- [Europe Hiring Index](https://hiring.marginnotes.me/index/) - Free CC BY 4.0 CSV counts of open roles in Europe by country, employer, ATS and department (194,755 roles on 2026-12-21, read from public Greenhouse, Lever, Personio, Teamtailor and similar boards). Free, no signup; a 561-row raw sample is on GitHub.
 
 ## Blockchain
 
