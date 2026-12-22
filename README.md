@@ -160,7 +160,8 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [AI Training Pay](https://www.aitrainingpay.com) - 4,000+ open AI training roles from 16 platforms (Mercor, Handshake AI, micro1, Alignerr and more) with the pay each listing states, platform profiles (payouts, lawsuits), a scam checker and a monthly pay report with CC BY data. Updated daily, free, no signup. Some links are referral links.
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
-- [Neural Roles](https://neuralroles.com) - About 16,000 open AI jobs (technical roles and AI training work) read from employers' own job boards through the day, plus salary pages by role and place and a monthly hiring report. English and Spanish. Free, no signup.
+- [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
+- [Neural Roles](https://neuralroles.com) - About 19,000 open AI jobs (technical, non-technical and AI training work) read from employers' own job boards through the day, plus salary pages by role and place and a monthly hiring report. English and Spanish, with AI training pages in more languages. Free, no signup.
 
 ## Data
 
@@ -284,9 +285,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [hiring.lat](https://hiring.lat) - Remote or relocation opportunities for LATAM workers.
 - [Meridian](https://meridianremote.com) - Remote tech jobs matched to your timezone for US, LATAM, and EU professionals; aggregated and deduplicated from top boards and ATS feeds.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com/) - 100% globally work from anywhere jobs.
-- [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
 - [Career Vault](https://careervault.io/)
-- [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [Jobspresso](https://jobspresso.co/remote-work/)
 - [We Work Remotely](https://weworkremotely.com/)
 - [RemoteYeah](https://remoteyeah.com/)
@@ -354,6 +353,9 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [WorkFromHomeJobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
 - [Remotified](https://remotified.co) - Remote jobs you can actually apply to. Every job says first whether you can apply from your country, and who says so.
 - [TrulyRemoteWork](https://trulyremotework.com) - Remote jobs open to applicants in any country, each checked for country, timezone and relocation limits before listing.
+- [Euro Remote](https://euroremotejobs.com/) - Remote jobs across Europe in tech and non-tech roles.
+- [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
+- [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -361,12 +363,12 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [APM Career](https://www.apmcareer.com/) - Curated for entry-level and junior PM positions.
 - [APM List](https://apmlist.com/) - Specialized for Associate PM roles and internships.
-- [apmlist.org](https://apmlist.org/) - Free list of Associate PM programs, PM internships and new grad PM roles, updated hourly.
 - [Best PM Jobs](https://www.bestpmjobs.com/)
 - [Mind the Product](https://www.mindtheproduct.com/jobs/) - A well-known job board for product managers and designers.
 - [Remote PM Jobs](https://remotepmjobs.com/) - Remote-only product manager jobs pulled directly from company ATSs and verified fully remote, with posted salary data.
 - [ProductManagementJob.com](https://productmanagementjob.com) - Product manager roles from APM to VP level, strongest in India.
 - [Lenny's Jobs](https://www.lennysjobs.com/) - Curated product, growth, AI, and startup jobs from top tech companies and high-growth startups.
+- [apmlist.org](https://apmlist.org/) - Free list of Associate PM programs, PM internships and new grad PM roles, updated hourly.
 
 ## Sales
 
@@ -441,8 +443,6 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [ClimateTechList](https://www.climatetechlist.com/) - Climate tech / green energy jobs for software engineers.
 - [Climatebase](https://climatebase.org/) - Access to job openings at thousands of climate tech companies and nonprofits.
-- [Flyway](https://theflyway.work/) - Remote, part-time & contract jobs and consultancies in climate, ESG, sustainability & social impact, with visa-friendly and career-change categories. Totally free.
-- [Green Jobs HQ](https://greenjobshq.com/) - 11,000+ climate, renewable-energy, and sustainability jobs worldwide collected daily from 640+ employer career sites, filterable by sector, job function, country, remote status, and salary (plus a free MCP server at `https://mcp.greenjobshq.com`).
 - [GreenLever](https://greenlever.co/)
 - [Rejobs](https://rejobs.org/en/) - Renewable Energy Jobs.
 - [NextGen Energy Jobs](https://www.nextgenenergyjobs.com/) - Power-sector jobs in grid, nuclear and fusion, renewables, storage and data centers, with pay where employers list it.
@@ -453,6 +453,8 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [HydroCareers](https://hydrocareers.com/) - Hydropower, pumped storage, and dam engineering jobs.
 - [NuclearHires](https://nuclearhires.com/) - Nuclear power, small modular reactor, and fusion energy jobs in the United States.
 - [SolarHires](https://solarhires.com/) - Solar installation, project development, and engineering jobs in the United States.
+- [Green Jobs HQ](https://greenjobshq.com/) - 11,000+ climate, renewable-energy, and sustainability jobs worldwide collected daily from 640+ employer career sites, filterable by sector, job function, country, remote status, and salary (plus a free MCP server at `https://mcp.greenjobshq.com`).
+- [Flyway](https://theflyway.work/) - Remote, part-time & contract jobs and consultancies in climate, ESG, sustainability & social impact, with visa-friendly and career-change categories. Totally free.
 
 ## Impact
 
@@ -561,6 +563,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [openradar](https://openradar.fun) - Open feed of vacancies and freelance orders from boards, RSS, Telegram channels and ATS career pages; contacts stay in the post, free API, RSS and MCP, no paid tier.
 - [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 - [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
+- [VisaRoles](https://visaroles.com/) - Tech jobs at employers with a public visa-sponsorship record (US H-1B filings, UK sponsor register), checked daily. US, UK, Canada, Germany, Ireland and the Netherlands.
 
 ## Entry Level
 
@@ -578,6 +581,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [FirstHire](https://getfirsthire.com/) - Fresher, new grad and internship jobs in India and the US, shown minutes after posting; the feed only has jobs from the last 48 hours.
 - [RoleWeek New Grad](https://roleweek.com/entry-level/new-grad/) - New grad and early-career developer jobs in the US and Canada, posted in the last 7 days plus older ones still open, read daily from employers' own careers pages. No account needed.
 - [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, linked to employers' own postings, with each company's hiring steps and re-apply rule where published. No account needed.
+- [BellAveGo](https://www.bellavego.com/internships) - Finance and law internships (2027–2028 summer and full-time analyst programs) and entry-level roles, read daily from banks', funds' and law firms' own career sites and tagged by class year, experience and city.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
