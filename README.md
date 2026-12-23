@@ -836,6 +836,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Loker Dollar](https://lokerdollar.com) - Remote jobs paying in USD that accept applicants from Indonesia, in Indonesian and English.
 - [jobsdb](https://www.jobsdb.com/)
 - [Lokr](https://lokr.id) - Indonesian job openings read daily from employers' own career sites, with CV matching; in Indonesian.
+- [Health Vietnam Jobs](https://healthvietnam.com/jobs) - Vietnam healthcare job directory for hospital, clinic, and pharma roles with a bilingual gross-to-net salary calculator and zero-auth MCP (`https://healthvietnam.com/mcp`).
 
 ### Latam
 
