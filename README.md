@@ -192,7 +192,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Ethereum Job Board](https://ethereumjobboard.com/)
 - [Avalanche Jobs](https://jobs.avax.network/jobs)
 - [Solana Jobs](https://jobs.solana.com/jobs)
-- [Dragonfly Jobs](https://jobs.dragonfly.xyz/jobs)
+- [Dragonfly Jobs](https://jobs.dragonfly.com/jobs)
 - [Remote3](https://www.remote3.co/remote-web3-jobs)
 - [BeInCrypto Jobs](https://beincrypto.com/jobs/)
 - [Sail on Chain](https://sailonchain.com/)
@@ -330,7 +330,6 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Remote Nomad Jobs](https://www.remotenomadjobs.com/) - Fully remote, work-from-anywhere jobs for digital nomads.
 - [RoleSense](https://role-sense.com/) - Surfaces per-job country eligibility and work-style signals (autonomy, pace, meeting load) parsed from the posting text; sourced directly from ATS boards (Greenhouse, Lever, Ashby, Workable, and more).
 - [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions.
-- [Remote Jobs API](https://remote-jobs-api.tten.no) - Free, no-auth REST feed of 300+ deduplicated remote tech jobs aggregated from Remotive, Remote OK, Jobicy, WWR & HN (salary where available).
 - [Jobicy](https://jobicy.com/jobs) - Daily remote job listings with salary information where available, apply without an account.
 - [Remotejobify](https://remotejobify.app/) - Remote jobs listed by the countries they hire from, each with the line from the post that proves it. Free, no account.
 - [Low Key Remote](https://lowkeyremote.com) - Low-stress, async remote jobs with no phone calls or video meetings, hand-checked for introverts, people with social anxiety and people with disabilities.
@@ -347,7 +346,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [First Monday](https://firstmonday.ai) - Remote jobs from employers' own job pages, with, for each of 23 countries, whether the job can hire someone living there, quoting the post.
 - [Munusly](https://munusly.com) - Remote marketing job board. Every listing shows which countries a candidate can apply from.
 - [WorkForOnlyFans](https://workforonlyfans.com) - Free remote job board for OnlyFans creator agencies: chatters, account managers, video editors, marketers and virtual assistants. Every listing is reviewed before it goes live.
-- [WorkinVirtual](https://workinvirtual.com/us-nationwide-remote-jobs/) - Free-to-browse remote jobs listed as open across the U.S., with work-location labels and application routes on the individual listings, plus guidance on confirming state eligibility, hours, and travel before applying.
+- [WorkinVirtual](https://workinvirtual.com/remote-jobs/?country=US&remote_scope=us_nationwide) - Free-to-browse remote jobs listed as open across the U.S., with work-location labels and application routes on the individual listings, plus guidance on confirming state eligibility, hours, and travel before applying.
 - [FreshJobList](https://freshjoblist.com) - Free remote, hybrid and on-site jobs from company career pages, refreshed daily; no account needed.
 - [WorkFromHomeJobs.io](https://workfromhomejobs.io) - Fully remote US jobs from handpicked employers, pulled from their own hiring systems and checked every 2 hours. Shows the pay and which states each job hires from. Free, no sign-up.
 - [Remotified](https://remotified.co) - Remote jobs you can actually apply to. Every job says first whether you can apply from your country, and who says so.
@@ -468,7 +467,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Job Board Search](https://jobboardsearch.com/)
 - [Monster](https://www.monster.com/)
 - [GitHub Jobs](https://www.github.careers/careers-home/jobs)
-- [Amazon Jobs](https://www.amazon.jobs/en)
+- [Amazon Jobs](https://atoz.amazon/jobs/)
 - [HackerNews Jobs](https://news.ycombinator.com/jobs)
 - [PowerToFly](https://powertofly.com/jobs/)
 - [whoishiring.io](https://whoishiring.io/)
