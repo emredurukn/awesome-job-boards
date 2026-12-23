@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Glitchbound Jobs](https://glitchbound-jobs.pages.dev/) - Index of about 3.1 million open roles read from 61,000 employer career sites on 24 applicant tracking systems, rebuilt nightly. Free to browse, with counts by vertical, platform and stock ticker.
 
 ## AI
 
