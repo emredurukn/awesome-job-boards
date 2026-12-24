@@ -278,6 +278,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Foorilla](https://foorilla.com/hiring/) - Tech and coding job listings.
 - [testdevjobs](https://testdevjobs.com/)
 - [Techny](https://techny.dev/) - Tech jobs in Egypt, Saudi Arabia and the UAE, read from company career pages every 3 hours.
+- [QAAnywhere](https://qaanywhere.com/) - Remote QA, SDET and test automation jobs, filterable by testing tool, seniority and country.
 
 ## Remote
 
