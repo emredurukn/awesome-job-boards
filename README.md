@@ -179,6 +179,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [GeospatialCareers](https://geospatialcareers.com/) - GIS, remote sensing, and geospatial data jobs in the United States.
 - [Quant Challenges](https://quantchallenges.com/jobs) - 550+ quantitative research, trading, and developer roles parsed directly from 70+ prop trading firms and hedge funds' Greenhouse, Ashby, and Lever ATS boards, with employer-stated USD salary ranges and visa-sponsorship filters. Free, no signup.
 - [Vector87](https://vector87.com/) - 29,700+ AI, ML, Data Science, and Data Engineering jobs tracked directly from S&P 500 and EU TOP 100 corporate ATS portals across 30+ countries, with tech stack and salary benchmarks. Free, no signup.
+- [Data First Jobs](https://datafirstjobs.com/) - Data engineering, analytics and data science jobs in the US and Canada, filterable by tech stack and skills.
 
 ## Blockchain
 
