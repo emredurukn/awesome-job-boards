@@ -709,6 +709,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [XING](https://www.xing.com/)
 - [arbeitnow](https://www.arbeitnow.com)
 - [jobkuppler](https://jobkuppler.de/) - Free job search for Germany with ads taken directly from employers' own career sites, including all DAX, MDAX and SDAX companies. No account needed. Also covers Austria, Switzerland, France and the Netherlands.
+- [SalamJobs](https://salamjobs.co/en/jobs) - Free job board for Muslims in Germany and Switzerland. Shows which employers have a documented prayer or quiet room, with the source for each. No fees for job seekers.
 
 ### Netherlands
 
