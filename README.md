@@ -709,6 +709,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [XING](https://www.xing.com/)
 - [arbeitnow](https://www.arbeitnow.com)
 - [jobkuppler](https://jobkuppler.de/) - Free job search for Germany with ads taken directly from employers' own career sites, including all DAX, MDAX and SDAX companies. No account needed. Also covers Austria, Switzerland, France and the Netherlands.
+- [Remote-KI-Jobs Deutschland](https://github.com/Luis247911/remote-ki-jobs-deutschland) - Open list of remote AI and software jobs in Germany. Every company fact has a source, data as JSON (German).
 
 ### Netherlands
 
