@@ -367,6 +367,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [ProductManagementJob.com](https://productmanagementjob.com) - Product manager roles from APM to VP level, strongest in India.
 - [Lenny's Jobs](https://www.lennysjobs.com/) - Curated product, growth, AI, and startup jobs from top tech companies and high-growth startups.
 - [apmlist.org](https://apmlist.org/) - Free list of Associate PM programs, PM internships and new grad PM roles, updated hourly.
+- [SeniorPMJobs](https://seniorpmjobs.eu/) - Senior to VP product manager roles at tech companies in Europe, from the companies' own careers pages, with published pay where stated. Updated weekly.
 
 ## Sales
 
