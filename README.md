@@ -829,6 +829,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Naukri](https://www.naukri.com/)
 - [IDE Jobs](https://idejobs.com) - Job search for software engineers in India: engineering roles only, searchable by role, city, experience, workplace and level, refreshed every morning.
 - [TechReferrals](https://techreferrals.in/) - Tech hiring and referral posts in India, filterable by role, company, and city, with links to the original posts.
+- [Stuket](https://stuket.in) - Free search across jobs and internships in India, from company career pages and Indian job boards.
 
 ### Asia
 
