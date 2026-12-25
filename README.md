@@ -640,6 +640,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from 900+ US tech companies' own careers pages, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down daily. Free to search.
 - [hire.page](https://hire.page/) - Jobs at US companies that sponsor H-1B visas, read from each employer's own careers site every 15 minutes, with the company's Department of Labor and USCIS filing record. Free to search.
 - [CDLJobs.Now](https://cdljobs.now/) - Truck driving jobs across the US (Class A and B CDL: OTR, regional, local home-daily, owner-operator, tanker, hazmat), read every hour from carriers' own career sites, with pay where the carrier posts it. Free CDL practice tests for every state.
+- [BeeRoles](https://beeroles.com/) - 10,000+ tech jobs (engineering, data/AI, product, sales) at top US companies such as OpenAI, Stripe and GitLab, read daily from each company's own careers page, with salary ranges where published and a remote filter. Free to search, no login.
 
 ### Australia
 
