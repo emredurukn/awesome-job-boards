@@ -709,6 +709,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [XING](https://www.xing.com/)
 - [arbeitnow](https://www.arbeitnow.com)
 - [jobkuppler](https://jobkuppler.de/) - Free job search for Germany with ads taken directly from employers' own career sites, including all DAX, MDAX and SDAX companies. No account needed. Also covers Austria, Switzerland, France and the Netherlands.
+- [Job Assist](https://job-assist.me/jobs/germany) - English-speaking jobs you can do from Germany, checked automatically so that ads asking for German are left out. Each job shows what its ad says about German. Lists are open without an account.
 
 ### Netherlands
 
