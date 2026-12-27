@@ -643,6 +643,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [hire.page](https://hire.page/) - Jobs at US companies that sponsor H-1B visas, read from each employer's own careers site every 15 minutes, with the company's Department of Labor and USCIS filing record. Free to search.
 - [CDLJobs.Now](https://cdljobs.now/) - Truck driving jobs across the US (Class A and B CDL: OTR, regional, local home-daily, owner-operator, tanker, hazmat), read every hour from carriers' own career sites, with pay where the carrier posts it. Free CDL practice tests for every state.
 - [BeeRoles](https://beeroles.com/) - 10,000+ tech jobs (engineering, data/AI, product, sales) at top US companies such as OpenAI, Stripe and GitLab, read daily from each company's own careers page, with salary ranges where published and a remote filter. Free to search, no login.
+- [Epic Analyst Jobs](https://epicanalystjobs.com/) - US jobs for Epic EHR analysts, read nightly from hospitals' own career sites. Free preview, paid full access.
 
 ### Australia
 
