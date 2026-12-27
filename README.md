@@ -667,6 +667,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [MapleStack](https://maplestack.ca/) - Canadian jobs with AI-powered matching.
 - [MapleRoles](https://www.mapleroles.ca/) - Canadian jobs from employers' own career pages, checked twice a day, with a resume match score.
 - [SEYLING](https://seyling.ca/) - Remote and hybrid jobs open to people in Canada, in English and French, with the provinces that can apply on each listing.
+- [VitalHires](https://vitalhires.io/) - Healthcare jobs across Canada (nursing, allied health, dental, lab), by province, city and specialty, with salary data.
 
 ### UK
 
