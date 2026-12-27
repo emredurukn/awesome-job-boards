@@ -161,6 +161,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
+- [Fidera](https://fiderahq.com) - About 800 remote AI-review roles for professionals (law, medicine, tax, engineering, languages), with the pay as posted and the date checked. Free, no signup. Some links are referral links.
 
 ## Data
 
