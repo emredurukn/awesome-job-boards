@@ -667,6 +667,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [MapleStack](https://maplestack.ca/) - Canadian jobs with AI-powered matching.
 - [MapleRoles](https://www.mapleroles.ca/) - Canadian jobs from employers' own career pages, checked twice a day, with a resume match score.
 - [SEYLING](https://seyling.ca/) - Remote and hybrid jobs open to people in Canada, in English and French, with the provinces that can apply on each listing.
+- [k12.careers](https://k12.careers/) - K-12 teaching and school jobs across Canada, by province, city and subject, with teacher salary guides.
 
 ### UK
 
