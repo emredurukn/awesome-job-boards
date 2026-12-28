@@ -383,7 +383,6 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [People Per Hour](https://www.peopleperhour.com)
 - [Fiverr](https://www.fiverr.com/)
 - [Hubstaff](https://hubstafftalent.net/)
-- [Outsource](https://outsource.com)
 - [GigGrabbers](https://www.giggrabbers.com/freelance-jobs)
 - [Techamana](https://www.techamana.com)
 - [YunoJuno](https://www.yunojuno.com/)
