@@ -844,6 +844,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 
 - [Findjobit](https://findjobit.com/jobs)
 - [RemoteJobs.lat](https://remotejobs.lat) - Remote job board for Latin American tech professionals.
+- [Find Best Job](https://find-best-job.com/vagas) - Jobs in Brazil, in Portuguese, by city, field and company.
 
 ### Africa
 
