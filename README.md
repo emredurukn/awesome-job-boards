@@ -581,6 +581,8 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [RoleWeek New Grad](https://roleweek.com/entry-level/new-grad/) - New grad and early-career developer jobs in the US and Canada, posted in the last 7 days plus older ones still open, read daily from employers' own careers pages. No account needed.
 - [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, linked to employers' own postings, with each company's hiring steps and re-apply rule where published. No account needed.
 - [BellAveGo](https://www.bellavego.com/internships) - Finance and law internships (2027–2028 summer and full-time analyst programs) and entry-level roles, read daily from banks', funds' and law firms' own career sites and tagged by class year, experience and city.
+- [Internships 2027](https://github.com/dougal-paw/internships-2027) - About 4,500 open internships, co-ops and working-student roles from 8,000+ employers' own Greenhouse, Ashby and Lever job boards, rebuilt daily, with a column for posts that say they sponsor visas. Free CSV, no sign-up.
+- [New Grad Jobs 2027](https://github.com/dougal-paw/new-grad-jobs-2027) - About 3,900 open new-grad, graduate-programme, entry-level and junior roles from the same 8,000+ employer job boards, rebuilt daily, by region, with a visa-sponsorship column. Free CSV, no sign-up.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
