@@ -843,6 +843,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 
 - [Findjobit](https://findjobit.com/jobs)
 - [RemoteJobs.lat](https://remotejobs.lat) - Remote job board for Latin American tech professionals.
+- [DuoSalto](https://duosalto.com/) - Job board for Latin America and the Caribbean, covering local work and remote roles with companies abroad, with country guides to getting paid. No fees for applicants.
 
 ### Africa
 
