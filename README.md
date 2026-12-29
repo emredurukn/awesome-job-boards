@@ -843,6 +843,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 
 - [Findjobit](https://findjobit.com/jobs)
 - [RemoteJobs.lat](https://remotejobs.lat) - Remote job board for Latin American tech professionals.
+- [AICareersOnly](https://aicareersonly.com/es?utm_source=awesome) - AI-only job board in Spanish and English, with roles open to people in Mexico, Latin America and Spain. Free to browse.
 
 ### Africa
 
