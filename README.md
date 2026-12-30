@@ -161,6 +161,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
+- [Neural Roles](https://neuralroles.com) - About 19,000 open AI jobs (technical, non-technical and AI training work) read from employers' own job boards through the day, plus salary pages by role and place and a monthly hiring report. English and Spanish, with AI training pages in more languages. Free, no signup.
 
 ## Data
 
