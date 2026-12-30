@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Otto Sensei](https://www.ottosensei.com/) - Job board with 1.9 million open jobs, checked every day; shows what a job asks for that your resume doesn't show. Free resume check and job scam check with no account. A free account opens whole posts; apply links are in the paid plan.
 
 ## AI
 
