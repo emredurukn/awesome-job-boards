@@ -719,6 +719,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Jobs in Amsterdam](http://www.jobinamsterdam.com/)
 - [Together Abroad](https://www.togetherabroad.nl/jobs.html)
 - [Jobs in the Netherlands](https://www.welcome-to-nl.nl/jobs/)
+- [Dutch Sponsor Jobs](https://listingrail.com/jobs/netherlands/) - Netherlands jobs at IND-recognised sponsors with 2026 Kennismigrant salary-threshold badges by age band.
 
 ### Denmark
 
