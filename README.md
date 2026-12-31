@@ -162,6 +162,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
 - [Joblano](https://joblano.com) - Remote AI training, evaluation and specialist roles from micro1 and SME Careers, with the pay and eligible countries each source states. Free to browse, no signup. Apply links are referral links.
+- [AIDataCareers.com](https://aidatacareers.com/) - Free, daily-updated directory of remote AI training, data annotation and AI evaluation jobs sourced from micro1, with advertised pay and independent job market statistics. May earn referral compensation.
 
 ## Data
 
@@ -237,6 +238,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [infosecjobs.io](https://infosecjobs.io) - Cybersecurity and AI security jobs from employers' own job boards, with posted pay shown and the certifications and skills employers ask for.
 - [TrackACert Job Market](https://trackacert.io/job-market/us) - Search US and UK cybersecurity and IT vacancies by certifications mentioned in the advert, such as Security+, CISSP, and GCIH.
 - [Offers Security](https://security.offers.jp/) - Japanese cybersecurity jobs (full-time) collected daily from about 350 employers' own career pages, free to browse without sign-up.
+- [FortHire](https://forthire.com) - Cybersecurity jobs that match you. See how you fit each role before you apply.
 
 ## Programming
 
@@ -280,6 +282,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Foorilla](https://foorilla.com/hiring/) - Tech and coding job listings.
 - [testdevjobs](https://testdevjobs.com/)
 - [Techny](https://techny.dev/) - Tech jobs in Egypt, Saudi Arabia and the UAE, read from company career pages every 3 hours.
+- [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
 
 ## Remote
 
@@ -357,6 +360,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
 - [HireWebs](https://hirewebs.com/find/work-from-home-jobs) - Remote US jobs from company career pages, with pages by role, state and company. Free to search, optional paid plan.
+- [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -683,6 +687,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [UK Visa Jobs](https://www.ukvisajobs.com/)
 - [SponsorJobs](https://sponsorjobs.co/)
 - [FireSafetyCareers UK](https://firesafetycareers.co.uk/) - Fire risk assessment, fire engineering, and building safety jobs in the UK.
+- [UK Hiring Index](https://hiring.lostendfound.com/) - Open UK roles at 161 technology and finance companies, read from their own job boards.
 - [PropCareers](https://propcareers.co.uk/) - Commercial property jobs in the UK, including surveying, asset management, and valuation.
 - [QSCareers](https://qscareers.co.uk/) - Quantity surveying, cost consultancy, and construction commercial management jobs in the UK.
 - [Outside IR35 Tech Jobs](https://outsideir35.org.uk/) - Tech-based contract roles outside of IR35 legislation.
