@@ -568,6 +568,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 - [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
 - [VisaRoles](https://visaroles.com/) - Tech jobs at employers with a public visa-sponsorship record (US H-1B filings, UK sponsor register), checked daily. US, UK, Canada, Germany, Ireland and the Netherlands.
+- [Daily HR Jobs](https://github.com/Digidai/daily-hr-jobs) - Recruiting, HR business partner, people operations and total rewards roles, refreshed daily, with JSON, CSV and Atom feed.
 
 ## Entry Level
 
