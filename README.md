@@ -361,6 +361,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
 - [HireWebs](https://hirewebs.com/find/work-from-home-jobs) - Remote US jobs from company career pages, with pages by role, state and company. Free to search, optional paid plan.
 - [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
+- [Daily Remote Jobs](https://github.com/Digidai/daily-remote-jobs) - Open-source list of remote roles in 12 categories, refreshed daily by a GitHub Action, with JSON, CSV and Atom feed.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
