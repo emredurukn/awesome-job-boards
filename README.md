@@ -637,6 +637,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [Library Jobs HQ](https://www.libraryjobshq.com/)
 - [USDevJobs](https://usdevjobs.com/) - Real-time job aggregator for software, AI/ML, and data engineer roles at US startups.
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
+- [SpaceJobs.Now](https://spacejobs.now/) - Aerospace, space, satellite, and defense engineering jobs read nightly from 200+ employers' own career sites, with posted pay, clearance filters, and a keyless MCP server.
 - [RemoteWorkUSA](https://www.remoteworkusa.com/) - Remote jobs for US residents, with location and category filters for easy search.
 - [Hiring Tempo](https://www.hiringtempo.com/) - New jobs from about 5,000 companies' own careers pages, most checked every hour, with a hiring trend chart for each company and an email when a company you follow posts. Closed jobs come down the same day. Free to search.
 - [hire.page](https://hire.page/) - Jobs at US companies that sponsor H-1B visas, read from each employer's own careers site every 15 minutes, with the company's Department of Labor and USCIS filing record. Free to search.
