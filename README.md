@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Firecrawl Job Postings](https://www.skills.sh/firecrawl/skills/firecrawl-job-postings) - Agent skill for Claude Code, Codex and other AI agents that searches the web for openings matching your role, location and pay, then scrapes each employer posting or applicant tracking page to confirm the role is still open. With the Firecrawl MCP server or CLI, the same agent can also query [Firecrawl Alexandria Jobs](https://alexandria.firecrawl.dev/categories/jobs) for postings from Greenhouse, Ashby and Workday career sites and Glassdoor. Needs a Firecrawl API key.
 
 ## AI
 
