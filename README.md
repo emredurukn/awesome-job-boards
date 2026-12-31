@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [ats-jobs-alert](https://github.com/aemon-cz/ats-jobs-alert) - Daily GitHub Actions job that saves the new openings of the companies you name (Greenhouse, Lever and Ashby job boards) as CSV and JSON. Open source (MIT); it runs a paid, pay-per-job Apify Actor on your own Apify account.
 
 ## AI
 
