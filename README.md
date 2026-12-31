@@ -692,6 +692,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [QSCareers](https://qscareers.co.uk/) - Quantity surveying, cost consultancy, and construction commercial management jobs in the UK.
 - [Outside IR35 Tech Jobs](https://outsideir35.org.uk/) - Tech-based contract roles outside of IR35 legislation.
 - [Totaljobs](https://www.totaljobs.com/)
+- [ContractFeed](https://contractfeed.co.uk/) - UK IT and tech contract roles inside and outside IR35, with day rates and duplicate agency adverts grouped.
 
 ### Germany
 
