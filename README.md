@@ -399,6 +399,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [SideQuest Board](https://www.sidequestboard.app) - Freelance gigs aggregated from public communities into one clean feed, for developers, designers, writers, and other freelancers.
 - [Only Hiring](https://onlyhiring.hassandev.me/) - Job posts from r/forhire and other hiring subreddits, with self-promotion and spam filtered out and a scam score on each job.
 - [cutters.club](https://cutters.club) - Freelance job board for video and audio editing, UGC, scriptwriting, social media, paid media and AI automation.
+- [AiCodeJobs](https://aicodejobs.com) - Freelance and full-time jobs for people who build with AI coding tools such as Claude Code, Cursor, Lovable and n8n; no commission.
 
 ## Fashion
 
