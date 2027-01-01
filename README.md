@@ -570,6 +570,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [Layoffs & Hires](https://layoffsandhires.com/jobs) - Search 830,000+ open jobs read daily from 12,000+ companies' career pages by role, country, remote status and level, alongside a sourced layoff tracker; every job links to the employer's own page.
 - [YapJob](https://www.yapjob.com/en/job-opportunities) - International job board aggregating opportunities abroad with job matching and alerts; account required, paid membership needed to apply and unlock full access.
 - [VisaRoles](https://visaroles.com/) - Tech jobs at employers with a public visa-sponsorship record (US H-1B filings, UK sponsor register), checked daily. US, UK, Canada, Germany, Ireland and the Netherlands.
+- [ApplyLoop](https://www.applyloop.app/english-jobs/) - Jobs advertised in English that don't ask for the local language, in about 90 countries, read daily from companies' own job boards. Marks employers on the official UK, US and Dutch visa sponsor lists. Search is free without an account; a daily email with a tailored resume is paid.
 
 ## Entry Level
 
