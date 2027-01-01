@@ -161,10 +161,13 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Work at AI Lab](https://workatailab.com) - Free search for English-language jobs at AI labs, each linking to the lab's own application page.
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
+- [Joblano](https://joblano.com) - Remote AI training, evaluation and specialist roles from micro1 and SME Careers, with the pay and eligible countries each source states. Free to browse, no signup. Apply links are referral links.
+- [AIDataCareers.com](https://aidatacareers.com/) - Free, daily-updated directory of remote AI training, data annotation and AI evaluation jobs sourced from micro1, with advertised pay and independent job market statistics. May earn referral compensation.
 
 ## Data
 
 - [DataJobs.com](https://datajobs.com/)
+- [Data Job House](https://datajobhouse.com/) - Data jobs straight from employers' own careers pages, no recruiters
 - [icrunchdata](https://icrunchdata.com/)
 - [Opendatascience Jobs](https://jobs.opendatascience.com/)
 - [AnalyticsVidhya Jobs](https://jobsnew.analyticsvidhya.com/jobs/all)
@@ -179,6 +182,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [GeospatialCareers](https://geospatialcareers.com/) - GIS, remote sensing, and geospatial data jobs in the United States.
 - [Quant Challenges](https://quantchallenges.com/jobs) - 550+ quantitative research, trading, and developer roles parsed directly from 70+ prop trading firms and hedge funds' Greenhouse, Ashby, and Lever ATS boards, with employer-stated USD salary ranges and visa-sponsorship filters. Free, no signup.
 - [Vector87](https://vector87.com/) - 29,700+ AI, ML, Data Science, and Data Engineering jobs tracked directly from S&P 500 and EU TOP 100 corporate ATS portals across 30+ countries, with tech stack and salary benchmarks. Free, no signup.
+- [Wait, What Do You Do?](https://waitwhatdoyoudo.com/) - US data and AI jobs read from employers' own career pages, each with the day it was first seen and whether it was reposted. Free.
 - [Data First Jobs](https://datafirstjobs.com/) - Data engineering, analytics and data science jobs in the US and Canada, filterable by tech stack and skills.
 
 ## Blockchain
@@ -237,6 +241,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [TrackACert Job Market](https://trackacert.io/job-market/us) - Search US and UK cybersecurity and IT vacancies by certifications mentioned in the advert, such as Security+, CISSP, and GCIH.
 - [Offers Security](https://security.offers.jp/) - Japanese cybersecurity jobs (full-time) collected daily from about 350 employers' own career pages, free to browse without sign-up.
 - [Secruit](https://secruit.co) - Cybersecurity job board pulling open roles daily from company career pages, filterable by role category,country, and work mode. No login required.
+- [FortHire](https://forthire.com) - Cybersecurity jobs that match you. See how you fit each role before you apply.
 
 ## Programming
 
@@ -280,6 +285,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Foorilla](https://foorilla.com/hiring/) - Tech and coding job listings.
 - [testdevjobs](https://testdevjobs.com/)
 - [Techny](https://techny.dev/) - Tech jobs in Egypt, Saudi Arabia and the UAE, read from company career pages every 3 hours.
+- [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
 
 ## Remote
 
@@ -357,6 +363,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
 - [HireWebs](https://hirewebs.com/find/work-from-home-jobs) - Remote US jobs from company career pages, with pages by role, state and company. Free to search, optional paid plan.
+- [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
@@ -384,7 +391,6 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [People Per Hour](https://www.peopleperhour.com)
 - [Fiverr](https://www.fiverr.com/)
 - [Hubstaff](https://hubstafftalent.net/)
-- [Outsource](https://outsource.com)
 - [GigGrabbers](https://www.giggrabbers.com/freelance-jobs)
 - [Techamana](https://www.techamana.com)
 - [YunoJuno](https://www.yunojuno.com/)
@@ -439,6 +445,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 
 - [Creative Gig Jobs](https://creativegigjobs.com) - Freelance and gig jobs for designers, illustrators, photographers, and creative professionals.
 - [ClockInToday](https://clockintoday.com/) - Free directory of 112 US gig apps and jobs you can start without an interview, showing the minimum age, background check, vehicle needs, and payout speed for each.
+- [The UGC Jobs](https://theugcjobs.com/) - Free board of paid, remote UGC creator jobs from apps and brands, each checked by hand, with the pay on every listing and filters for country, face or no-face and pay type.
 
 ## Climate & Green Tech
 
@@ -515,7 +522,6 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [ClearanceJobs](https://www.clearancejobs.com/)
 - [IT Job Pro](https://itjobpro.com/)
 - [CampaignJobs](https://jp.campaignlive.co.uk/jobs)
-- [Wait, What Do You Do?](https://waitwhatdoyoudo.com/)
 - [Getwork](https://getwork.com/)
 - [Lensa](https://lensa.com/)
 - [4 day week](https://4dayweek.io/)
@@ -583,6 +589,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [RoleWeek New Grad](https://roleweek.com/entry-level/new-grad/) - New grad and early-career developer jobs in the US and Canada, posted in the last 7 days plus older ones still open, read daily from employers' own careers pages. No account needed.
 - [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, linked to employers' own postings, with each company's hiring steps and re-apply rule where published. No account needed.
 - [BellAveGo](https://www.bellavego.com/internships) - Finance and law internships (2027–2028 summer and full-time analyst programs) and entry-level roles, read daily from banks', funds' and law firms' own career sites and tagged by class year, experience and city.
+- [JobIn](https://joinjobin.es/) - Internships and Summer Internships 2027 in Spain and the rest of Europe, read every hour from companies' own career sites, with each program's deadline. Free for students.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
@@ -684,10 +691,12 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [UK Visa Jobs](https://www.ukvisajobs.com/)
 - [SponsorJobs](https://sponsorjobs.co/)
 - [FireSafetyCareers UK](https://firesafetycareers.co.uk/) - Fire risk assessment, fire engineering, and building safety jobs in the UK.
+- [UK Hiring Index](https://hiring.lostendfound.com/) - Open UK roles at 161 technology and finance companies, read from their own job boards.
 - [PropCareers](https://propcareers.co.uk/) - Commercial property jobs in the UK, including surveying, asset management, and valuation.
 - [QSCareers](https://qscareers.co.uk/) - Quantity surveying, cost consultancy, and construction commercial management jobs in the UK.
 - [Outside IR35 Tech Jobs](https://outsideir35.org.uk/) - Tech-based contract roles outside of IR35 legislation.
 - [Totaljobs](https://www.totaljobs.com/)
+- [ContractFeed](https://contractfeed.co.uk/) - UK IT and tech contract roles inside and outside IR35, with day rates and duplicate agency adverts grouped.
 
 ### Germany
 
@@ -804,6 +813,7 @@ You can also check out [open-source-jobs](https://github.com/timqian/open-source
 - [FirstSeen](https://firstseen.eu/) - Tech jobs in the EU, EEA and Switzerland, read from 1,600+ employers' own job boards, with the date each role was first seen.
 - [EuroJobs.ai](https://eurojobs.ai/) - IT jobs across Europe read hourly from 21,000 employers' own career pages. Filters for visa sponsorship, English-speaking teams, salary and remote.
 - [PhD Find](https://www.phdfind.com/en/phd/salaried) - Salaried doctoral vacancies across Europe, with pay and contract details where available and links to the original recruitment notices.
+- [JOBX](https://jobx.ge/en) - Jobs across Georgia (the country), searchable by city, category and salary or on a map. In Georgian and English, no account needed to search.
 
 ### Malta
 
