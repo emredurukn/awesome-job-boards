@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [ATS Hiring Signal Radar](https://github.com/kkhomej33-netizen/ats-hiring-signal-radar) - Zero-dependency open-source (MIT) Python CLI and GitHub Action that monitors public Greenhouse, Ashby, and Lever job boards by keyword, remote status, salary, and 60+ tech-stack signals with incremental deduplication. Free, no API key required.
 
 ## AI
 
