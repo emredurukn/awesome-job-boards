@@ -162,6 +162,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [AI Global Work](https://aiglobalwork.com) - Paid AI training roles (tutor, rater, evaluator, expert review) from Mercor, micro1, Alignerr, xAI, Scale AI and other platforms, with the pay and unit each listing states and the countries it names. Rechecked daily, free. Some apply links are referral links.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Refreshed daily, free, no signup. Most apply links are referral links.
 - [Joblano](https://joblano.com) - Remote AI training, evaluation and specialist roles from micro1 and SME Careers, with the pay and eligible countries each source states. Free to browse, no signup. Apply links are referral links.
+- [Trainwage](https://trainwage.com/?utm_source=github-awesome-job-boards) - Trainwage (trainwage.com): free directory of 31 hand-checked programs paying people to train AI and robots, with published pay, eligible countries, payout methods, red flags and sources.
 
 ## Data
 
