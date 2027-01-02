@@ -589,6 +589,7 @@ You can also check out [established-remote](https://github.com/yanirs/establishe
 - [internradar](https://internradar.eu/) - Tech internships and graduate roles across Europe, linked to employers' own postings, with each company's hiring steps and re-apply rule where published. No account needed.
 - [BellAveGo](https://www.bellavego.com/internships) - Finance and law internships (2027–2028 summer and full-time analyst programs) and entry-level roles, read daily from banks', funds' and law firms' own career sites and tagged by class year, experience and city.
 - [JobIn](https://joinjobin.es/) - Internships and Summer Internships 2027 in Spain and the rest of Europe, read every hour from companies' own career sites, with each program's deadline. Free for students.
+- [Summer 2027 Tech Internships and New Grad Jobs](https://github.com/asinadarsh/Tech-Internships-and-New-Grad-Jobs-2027) - Software, data, AI and hardware internships and new grad roles in the US and Canada, rebuilt every few hours from about 1,000 companies' own career sites. No account needed.
 
 You can also check out [awesome-internships](https://github.com/lodthe/awesome-internships) and [List-Of-Open-Source-Internships-Programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs)
 
