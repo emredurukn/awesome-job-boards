@@ -363,6 +363,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [EligiblJobs](https://eligibljobs.com/) - Remote jobs that show which countries can apply.
 - [HireWebs](https://hirewebs.com/find/work-from-home-jobs) - Remote US jobs from company career pages, with pages by role, state and company. Free to search, optional paid plan.
 - [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
+- [Dalvanta](https://dalvanta.com/en) - Remote jobs at US companies open to people outside the US, with the countries each ad accepts, read daily from the companies' career pages. Free, no account, in six languages.
   
 You can also check out [established-remote](https://github.com/yanirs/established-remote) for a list of established remote jobs.
 
