@@ -285,6 +285,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [testdevjobs](https://testdevjobs.com/)
 - [Techny](https://techny.dev/) - Tech jobs in Egypt, Saudi Arabia and the UAE, read from company career pages every 3 hours.
 - [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
+- [Global Jobs Radar](https://jobs.whataicando.site/) - Search technical jobs by location eligibility, work setup and published salary; apply via original listing.
 
 ## Remote
 
