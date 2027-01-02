@@ -118,6 +118,7 @@ If you find this list helpful, consider supporting it via [GitHub Sponsors](http
 - [Backdoor](https://backdoorai.app/) - Matches your background to startups and suggests founders to contact, with personalized email drafts.
 - [ApplyArc](https://applyarc.io/find-opportunities) - Finds jobs based on your resume or career summary and offers tools to track applications and interviews. Search without an account.
 - [HighCircl Job Search](https://jobsearch.highcircl.com/search) - Shows employer job postings across six countries and tracks applications. Browse a preview without signing in.
+- [Job Scout](https://snninc.github.io/job-scout-public/) - Search public job boards by title, pay and work location. A local Python dashboard highlights matching skills and missing qualifications. Free without an account. Optional AI scoring requires a separate API key.
 
 ## AI
 
